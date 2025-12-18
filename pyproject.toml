@@ -1,0 +1,27 @@
+[project]
+name = "randompatternprojector"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Daisuke Nakajima", email = "72136019+DaisukeNakajima001@users.noreply.github.com" }
+]
+requires-python = ">=3.11"
+dependencies = [
+    "imageio>=2.37.2",
+    "matplotlib>=3.10.8",
+    "numpy>=2.3.5",
+    "pillow>=12.0.0",
+    "pygame>=2.6.1",
+    "pyspeckle>=0.6.0",
+    "rich>=14.2.0",
+    "speckle-pattern>=1.3.3",
+    "typer>=0.20.0",
+]
+
+[project.scripts]
+randompatternprojector = "randompatternprojector:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
